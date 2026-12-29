@@ -1,0 +1,232 @@
+# Turkish translation for WC Draft Media Cleaner
+# Copyright (C) 2026 Orhan Tekten
+# Author: Orhan Tekten <https://orhantekten.com/>
+msgid ""
+msgstr ""
+"Project-Id-Version: WC Draft Media Cleaner 2.0.2\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "WC Draft Media Cleaner"
+msgstr "WC Taslak ve Medya Temizleyici"
+
+msgid "WooCommerce must be installed and active to use this plugin."
+msgstr "Bu eklentiyi kullanmak için WooCommerce kurulu ve etkin olmalıdır."
+
+msgid "Draft & Media Cleaner"
+msgstr "Taslak ve Medya Temizleyici"
+
+msgid "Draft Cleaner"
+msgstr "Taslak Temizleyici"
+
+msgid "Open Report"
+msgstr "Raporu Aç"
+
+msgid "Read-only audit by default. Shared media is always protected and reported before any deletion."
+msgstr "Varsayılan olarak salt okunur denetim yapılır. Başka yerde kullanılan görseller her zaman korunur ve silinmeden önce raporlanır."
+
+msgid "Audit Report"
+msgstr "Denetim Raporu"
+
+msgid "Activity Log"
+msgstr "İşlem Geçmişi"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Dry-run report active:"
+msgstr "Kuru çalıştırma raporu etkin:"
+
+msgid "No products or images have been modified. Review protected image warnings carefully before opening the confirmation dialog."
+msgstr "Hiçbir ürün veya görsel değiştirilmedi. Onay penceresini açmadan önce korunan görsel uyarılarını dikkatlice inceleyin."
+
+msgid "Draft products (total / batch)"
+msgstr "Taslak ürün (toplam / grup)"
+
+msgid "Unused images (deletable)"
+msgstr "Kullanılmayan görsel (silinebilir)"
+
+msgid "Protected images (kept)"
+msgstr "Korunan görsel (silinmez)"
+
+msgid "Reclaimable disk space"
+msgstr "Kazanılacak disk alanı"
+
+msgid "Batch size"
+msgstr "Grup boyutu"
+
+msgid "Rescan (Dry-run)"
+msgstr "Yeniden Tara (Kuru Çalıştırma)"
+
+msgid "Export CSV"
+msgstr "CSV Dışa Aktar"
+
+msgid "Export JSON"
+msgstr "JSON Dışa Aktar"
+
+msgid "Review & Clean Selected"
+msgstr "Seçilenleri İncele ve Temizle"
+
+msgid "No draft products found"
+msgstr "Taslak ürün bulunamadı"
+
+msgid "Your WooCommerce store currently has no draft products waiting for cleanup."
+msgstr "WooCommerce mağazanızda temizlenmeyi bekleyen taslak ürün bulunmuyor."
+
+msgid "Draft Products in Current Batch"
+msgstr "Mevcut Gruptaki Taslak Ürünler"
+
+msgid "selected"
+msgstr "seçili"
+
+msgid "Product"
+msgstr "Ürün"
+
+msgid "SKU"
+msgstr "Stok Kodu"
+
+msgid "Type"
+msgstr "Tür"
+
+msgid "Variations"
+msgstr "Varyasyon"
+
+msgid "Images"
+msgstr "Görsel"
+
+msgid "Modified"
+msgstr "Güncelleme"
+
+msgid "Media Usage Audit"
+msgstr "Görsel Kullanım Denetimi"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Safe to delete"
+msgstr "Silinebilir"
+
+msgid "Protected"
+msgstr "Korunuyor"
+
+msgid "Preview"
+msgstr "Önizleme"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Usage & Protection Report"
+msgstr "Kullanım ve Koruma Raporu"
+
+msgid "No external references found."
+msgstr "Başka bir yerde kullanım tespit edilmedi."
+
+msgid "Confirm Cleanup Operation"
+msgstr "Temizleme İşlemini Onayla"
+
+msgid "Cleanup Mode"
+msgstr "Temizleme Modu"
+
+msgid "Safe mode: Move selected products to Trash and keep all images"
+msgstr "Güvenli mod: Seçilen ürünleri Çöp Kutusuna taşı, tüm görselleri koru"
+
+msgid "Permanent delete: Remove selected products and strictly unused images"
+msgstr "Kalıcı silme: Seçilen ürünleri ve kesinlikle kullanılmayan görselleri sil"
+
+msgid "I have a recent backup of my WordPress database and wp-content/uploads folder."
+msgstr "WordPress veritabanımın ve wp-content/uploads klasörümün güncel yedeğini aldım."
+
+#, php-format
+msgid "Type %s to confirm this action:"
+msgstr "İşlemi onaylamak için %s yazın:"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Confirm Cleanup"
+msgstr "Temizlemeyi Onayla"
+
+msgid "Save Settings"
+msgstr "Ayarları Kaydet"
+
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+msgid "Clear Log"
+msgstr "Geçmişi Temizle"
+
+msgid "Audit log cleared."
+msgstr "İşlem geçmişi temizlendi."
+
+msgid "No cleanup operations have been recorded yet."
+msgstr "Henüz kayıtlı bir temizleme işlemi bulunmuyor."
+
+msgid "You do not have permission to perform cleanup operations."
+msgstr "Temizleme işlemi yapmak için yetkiniz yok."
+
+msgid "Please confirm that you have taken a site backup before continuing."
+msgstr "Devam etmeden önce site yedeği aldığınızı onaylayın."
+
+#, php-format
+msgid "Confirmation failed. Type \"%s\" exactly to authorize this action."
+msgstr "Onay başarısız. Bu işleme izin vermek için tam olarak \"%s\" yazın."
+
+msgid "Developed by"
+msgstr "Geliştirici:"
+
+msgid "Confirmation keyword:"
+msgstr "Onay kelimesi:"
+
+msgid "Plugin Language"
+msgstr "Eklenti Dili"
+
+msgid "Automatic (Use WordPress site language)"
+msgstr "Otomatik (WordPress site dilini kullan)"
+
+msgid "Changes only this plugin interface and confirmation keyword (SİL / DELETE)."
+msgstr "Yalnızca bu eklentinin arayüz dilini ve onay kelimesini (SİL / DELETE) değiştirir."
+
+msgid "Preview Product"
+msgstr "Ürünü Önizle"
+
+msgid "Invalid request method."
+msgstr "Geçersiz istek yöntemi."
+
+msgid "Please wait, cleanup is in progress..."
+msgstr "Lütfen bekleyiniz, temizleme işlemi devam ediyor..."
+
+msgid "Do not close or refresh this window until the operation finishes."
+msgstr "İşlem tamamlanana kadar bu pencereyi kapatmayın veya sayfayı yenilemeyin."
+
+msgid "Processing..."
+msgstr "İşlem devam ediyor..."
+
+msgid "About & Developer"
+msgstr "Hakkında ve Geliştirici"
+
+msgid "Developer"
+msgstr "Geliştirici"
+
+msgid "Website"
+msgstr "Web Sitesi"
+
+msgid "GitHub Repository"
+msgstr "GitHub Deposu"
+
+msgid "Developer Website"
+msgstr "Geliştirici Web Sitesi"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "GitHub"
+msgstr "GitHub"

@@ -1,0 +1,232 @@
+# English translation for WC Draft Media Cleaner
+# Copyright (C) 2026 Orhan Tekten
+# Author: Orhan Tekten <https://orhantekten.com/>
+msgid ""
+msgstr ""
+"Project-Id-Version: WC Draft Media Cleaner 2.0.2\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "WC Draft Media Cleaner"
+msgstr "WC Draft Media Cleaner"
+
+msgid "WooCommerce must be installed and active to use this plugin."
+msgstr "WooCommerce must be installed and active to use this plugin."
+
+msgid "Draft & Media Cleaner"
+msgstr "Draft & Media Cleaner"
+
+msgid "Draft Cleaner"
+msgstr "Draft Cleaner"
+
+msgid "Open Report"
+msgstr "Open Report"
+
+msgid "Read-only audit by default. Shared media is always protected and reported before any deletion."
+msgstr "Read-only audit by default. Shared media is always protected and reported before any deletion."
+
+msgid "Audit Report"
+msgstr "Audit Report"
+
+msgid "Activity Log"
+msgstr "Activity Log"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Dry-run report active:"
+msgstr "Dry-run report active:"
+
+msgid "No products or images have been modified. Review protected image warnings carefully before opening the confirmation dialog."
+msgstr "No products or images have been modified. Review protected image warnings carefully before opening the confirmation dialog."
+
+msgid "Draft products (total / batch)"
+msgstr "Draft products (total / batch)"
+
+msgid "Unused images (deletable)"
+msgstr "Unused images (deletable)"
+
+msgid "Protected images (kept)"
+msgstr "Protected images (kept)"
+
+msgid "Reclaimable disk space"
+msgstr "Reclaimable disk space"
+
+msgid "Batch size"
+msgstr "Batch size"
+
+msgid "Rescan (Dry-run)"
+msgstr "Rescan (Dry-run)"
+
+msgid "Export CSV"
+msgstr "Export CSV"
+
+msgid "Export JSON"
+msgstr "Export JSON"
+
+msgid "Review & Clean Selected"
+msgstr "Review & Clean Selected"
+
+msgid "No draft products found"
+msgstr "No draft products found"
+
+msgid "Your WooCommerce store currently has no draft products waiting for cleanup."
+msgstr "Your WooCommerce store currently has no draft products waiting for cleanup."
+
+msgid "Draft Products in Current Batch"
+msgstr "Draft Products in Current Batch"
+
+msgid "selected"
+msgstr "selected"
+
+msgid "Product"
+msgstr "Product"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Variations"
+msgstr "Variations"
+
+msgid "Images"
+msgstr "Images"
+
+msgid "Modified"
+msgstr "Modified"
+
+msgid "Media Usage Audit"
+msgstr "Media Usage Audit"
+
+msgid "All"
+msgstr "All"
+
+msgid "Safe to delete"
+msgstr "Safe to delete"
+
+msgid "Protected"
+msgstr "Protected"
+
+msgid "Preview"
+msgstr "Preview"
+
+msgid "File"
+msgstr "File"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Size"
+msgstr "Size"
+
+msgid "Usage & Protection Report"
+msgstr "Usage & Protection Report"
+
+msgid "No external references found."
+msgstr "No external references found."
+
+msgid "Confirm Cleanup Operation"
+msgstr "Confirm Cleanup Operation"
+
+msgid "Cleanup Mode"
+msgstr "Cleanup Mode"
+
+msgid "Safe mode: Move selected products to Trash and keep all images"
+msgstr "Safe mode: Move selected products to Trash and keep all images"
+
+msgid "Permanent delete: Remove selected products and strictly unused images"
+msgstr "Permanent delete: Remove selected products and strictly unused images"
+
+msgid "I have a recent backup of my WordPress database and wp-content/uploads folder."
+msgstr "I have a recent backup of my WordPress database and wp-content/uploads folder."
+
+#, php-format
+msgid "Type %s to confirm this action:"
+msgstr "Type %s to confirm this action:"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Confirm Cleanup"
+msgstr "Confirm Cleanup"
+
+msgid "Save Settings"
+msgstr "Save Settings"
+
+msgid "Settings saved."
+msgstr "Settings saved."
+
+msgid "Clear Log"
+msgstr "Clear Log"
+
+msgid "Audit log cleared."
+msgstr "Audit log cleared."
+
+msgid "No cleanup operations have been recorded yet."
+msgstr "No cleanup operations have been recorded yet."
+
+msgid "You do not have permission to perform cleanup operations."
+msgstr "You do not have permission to perform cleanup operations."
+
+msgid "Please confirm that you have taken a site backup before continuing."
+msgstr "Please confirm that you have taken a site backup before continuing."
+
+#, php-format
+msgid "Confirmation failed. Type \"%s\" exactly to authorize this action."
+msgstr "Confirmation failed. Type \"%s\" exactly to authorize this action."
+
+msgid "Developed by"
+msgstr "Developed by"
+
+msgid "Confirmation keyword:"
+msgstr "Confirmation keyword:"
+
+msgid "Plugin Language"
+msgstr "Plugin Language"
+
+msgid "Automatic (Use WordPress site language)"
+msgstr "Automatic (Use WordPress site language)"
+
+msgid "Changes only this plugin interface and confirmation keyword (SİL / DELETE)."
+msgstr "Changes only this plugin interface and confirmation keyword (SİL / DELETE)."
+
+msgid "Preview Product"
+msgstr "Preview Product"
+
+msgid "Invalid request method."
+msgstr "Invalid request method."
+
+msgid "Please wait, cleanup is in progress..."
+msgstr "Please wait, cleanup is in progress..."
+
+msgid "Do not close or refresh this window until the operation finishes."
+msgstr "Do not close or refresh this window until the operation finishes."
+
+msgid "Processing..."
+msgstr "Processing..."
+
+msgid "About & Developer"
+msgstr "About & Developer"
+
+msgid "Developer"
+msgstr "Developer"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "GitHub Repository"
+msgstr "GitHub Repository"
+
+msgid "Developer Website"
+msgstr "Developer Website"
+
+msgid "License"
+msgstr "License"
+
+msgid "GitHub"
+msgstr "GitHub"

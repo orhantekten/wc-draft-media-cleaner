@@ -1,0 +1,34 @@
+{
+  "name": "orhantekten/wc-draft-media-cleaner",
+  "description": "Safely audit and clean WooCommerce draft products and strictly unused images with dry-run reporting and typed SİL/DELETE confirmation.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/orhantekten/wc-draft-media-cleaner",
+  "support": {
+    "issues": "https://github.com/orhantekten/wc-draft-media-cleaner/issues",
+    "source": "https://github.com/orhantekten/wc-draft-media-cleaner"
+  },
+  "authors": [
+    {
+      "name": "Orhan Tekten",
+      "homepage": "https://orhantekten.com/",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "classmap": [
+      "includes/"
+    ]
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "cleanup",
+    "draft-products",
+    "media-cleaner",
+    "unused-images"
+  ]
+}
